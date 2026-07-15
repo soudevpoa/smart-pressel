@@ -28,7 +28,7 @@ export default function LoginPage() {
     <div className="min-h-screen flex items-center justify-center bg-gray-950 p-4">
       <Card className="w-full max-w-sm border-zinc-800 bg-zinc-900/50 backdrop-blur-sm text-zinc-100 shadow-2xl">
         <CardHeader className="space-y-1 text-center">
-          <CardTitle className="text-2xl font-bold">FlowConvert</CardTitle>
+          <CardTitle className="text-2xl font-bold">Smart Pressel</CardTitle>
           <CardDescription className="text-zinc-400">
             {isLogin ? 'Entre com sua conta' : 'Crie sua conta agora'}
           </CardDescription>
