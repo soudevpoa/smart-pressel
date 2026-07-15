@@ -39,3 +39,21 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Dependências (ESSA É A MAIS IMPORTANTE)
+.pnp
+.pnp.js
+
+# Variáveis de ambiente (SEGURANÇA)
+.env*.local
+
+# Logs e builds
+dist
+.next
+out
+build
+*.log
+
+# IDEs
+.vscode
+.idea
